@@ -1,0 +1,1 @@
+Qui presenteremo i nostri lavori svolti in linguaggio C++.
